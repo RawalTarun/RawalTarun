@@ -1,83 +1,109 @@
- <!-- Profile README for RawalTarun -->
+ <div align="center">
 
-<div align="center">
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,50:7200CA,100:E100FF&height=220&section=header&text=RAWAL%20TARUN&fontSize=55&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=CREATIVE%20DEVELOPER%20%7C%20CODE%20ARTIST&descAlignY=60&descSize=16"/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,50:6A0DAD,100:BD5DFF&height=220&section=header&text=RAWAL%20TARUN&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=FULL%20STACK%20DEVELOPER%20LEARNER&descAlignY=58&animation=fadeIn" width="100%"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=C084FC&center=true&vCenter=true&width=600&lines=Hey+There!+I'm+Rawal+Tarun+%F0%9F%91%8B;Frontend+Developer+%F0%9F%92%BB;Learning+Full+Stack+Development+%F0%9F%9A%80;Turning+Ideas+Into+Reality+%E2%9C%A8" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&pause=1000&color=D580FF&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile!;I+am+Rawal+Tarun;Frontend+Developer+%F0%9F%92%BB;Building+Creative+Web+Experiences;Code.+Create.+Innovate." />
 
 <br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-RawalTarun-181717?style=for-the-badge&logo=github)](https://github.com/RawalTarun)
-
-</div>
-
-
-## ⚡ TECH STACK
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=html,css,cpp,js,git,github,vscode&theme=dark" />
+<img src="https://komarev.com/ghpvc/?username=RawalTarun&label=PROFILE+VIEWS&color=8A2BE2&style=for-the-badge"/>
 
 </div>
 
 ---
 
-## 🚀 MY PROJECTS
+<h2 align="center">✦ ABOUT ME ✦</h2>
 
-| Project | Description | Technology |
-|---|---|---|
-| [CPP-PROGRAMS](https://github.com/RawalTarun/CPP-PROGRAMS) | C++ Programming | C++ |
-| [C-LANGUAGE](https://github.com/RawalTarun/C-LANGUAGE) | C Programming | C |
-| [HTML](https://github.com/RawalTarun/HTML) | HTML Practice | HTML |
-| [CSS](https://github.com/RawalTarun/CSS) | CSS Projects | CSS |
-| [MEDIA-QUERY](https://github.com/RawalTarun/MEDIA-QUERY) | Responsive Design | CSS |
+```javascript
+const developer = {
+    name: "Rawal Tarun",
+    username: "RawalTarun",
+    role: "Web Developer",
+    learning: ["HTML", "CSS", "JavaScript"],
+    tools: ["VS Code", "Git", "GitHub"],
+    passion: "Creating beautiful websites",
+    goal: "Full Stack Developer"
+};
+```
 
 ---
 
-## 📊 GITHUB STATISTICS
+<h2 align="center">⚡ MY TECH UNIVERSE</h2>
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=RawalTarun&show_icons=true&theme=midnight-purple&hide_border=true&bg_color=0D1117&title_color=C084FC&icon_color=BD5DFF&text_color=FFFFFF" />
+<img src="https://skillicons.dev/icons?i=html,css,js,cpp,git,github,vscode&theme=dark" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RawalTarun&layout=compact&theme=midnight-purple&hide_border=true&bg_color=0D1117&title_color=C084FC&text_color=FFFFFF" />
+</div>
+
+---
+
+<h2 align="center">🚀 FEATURED PROJECTS</h2>
+
+<div align="center">
+
+<a href="https://github.com/RawalTarun/HTML">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=RawalTarun&repo=HTML&theme=midnight-purple&hide_border=true"/>
+</a>
+
+<a href="https://github.com/RawalTarun/CSS">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=RawalTarun&repo=CSS&theme=midnight-purple&hide_border=true"/>
+</a>
+
+<a href="https://github.com/RawalTarun/MEDIA-QUERY">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=RawalTarun&repo=MEDIA-QUERY&theme=midnight-purple&hide_border=true"/>
+</a>
+
+<a href="https://github.com/RawalTarun/CPP-PROGRAMS">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=RawalTarun&repo=CPP-PROGRAMS&theme=midnight-purple&hide_border=true"/>
+</a>
+
+</div>
+
+---
+
+<h2 align="center">📊 GITHUB STATISTICS</h2>
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=RawalTarun&show_icons=true&theme=midnight-purple&hide_border=true&bg_color=090014"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RawalTarun&layout=compact&theme=midnight-purple&hide_border=true&bg_color=090014"/>
 
 <br/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=RawalTarun&theme=midnight-purple&hide_border=true&background=0D1117" />
+<img width="75%" src="https://streak-stats.demolab.com?user=RawalTarun&theme=midnight-purple&hide_border=true&background=090014"/>
 
 </div>
 
 ---
 
-## 📈 CONTRIBUTION GRAPH
+<h2 align="center">🐍 MY CONTRIBUTION SNAKE</h2>
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=RawalTarun&bg_color=0D1117&color=C084FC&line=BD5DFF&point=FFFFFF&area=true&hide_border=true" width="100%"/>
+<img src="https://raw.githubusercontent.com/RawalTarun/RawalTarun/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake"/>
 
 </div>
 
 ---
 
-## 🎯 CURRENT FOCUS
+<h2 align="center">🌐 CONNECT WITH ME</h2>
 
-- 🌱 Learning Full Stack Development.
-- 💻 Building creative websites.
-- 🎨 Improving UI/UX and responsive design.
-- 🚀 Exploring new technologies.
-- 🔥 Becoming better every day.
+<div align="center">
+
+<a href="https://github.com/RawalTarun">
+<img src="https://img.shields.io/badge/GitHub-Profile-8A2BE2?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</div>
 
 ---
 
 <div align="center">
 
-### 💜 THANKS FOR VISITING MY PROFILE!
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=BD5DFF&center=true&vCenter=true&width=500&lines=Thanks+for+visiting!;Keep+Building.+Keep+Growing.+%F0%9F%92%9C" />
 
-**Code • Create • Innovate • Repeat**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:BD5DFF,50:6A0DAD,100:090014&height=120&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,50:7200CA,100:E100FF&height=120&section=footer"/>
 
 </div>
-
