@@ -12,20 +12,6 @@
 
 ---
 
-<h2 align="center">✦ ABOUT ME ✦</h2>
-
-```javascript
-const developer = {
-    name: "Rawal Tarun",
-    username: "RawalTarun",
-    role: "Web Developer",
-    learning: ["HTML", "CSS", "JavaScript"],
-    tools: ["VS Code", "Git", "GitHub"],
-    passion: "Creating beautiful websites",
-    goal: "Full Stack Developer"
-};
-```
-
 ---
 
 <h2 align="center">⚡ MY TECH UNIVERSE</h2>
