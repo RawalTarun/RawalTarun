@@ -20,7 +20,7 @@
 const tarun = {
     name: "Rawal Tarun",
     username: "RawalTarun",
-    role: "Full Stack Developer Learner",
+    role: "Full Stack Developer",
     interests: ["Web Development", "UI Design"],
     currentlyLearning: ["Frontend", "Backend"],
     hobbies: ["Coding", "Designing", "Exploring"],
