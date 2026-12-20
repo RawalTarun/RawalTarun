@@ -12,25 +12,6 @@
 
 </div>
 
----
-
-## 👨‍💻 ABOUT ME
-
-```javascript
-const tarun = {
-    name: "Rawal Tarun",
-    username: "RawalTarun",
-    role: "Full Stack Developer",
-    interests: ["Web Development", "UI Design"],
-    currentlyLearning: ["Frontend", "Backend"],
-    hobbies: ["Coding", "Designing", "Exploring"],
-    goal: "Become a Professional Developer"
-};
-
-console.log("Welcome to my GitHub Profile!");
-```
-
----
 
 ## ⚡ TECH STACK
 
